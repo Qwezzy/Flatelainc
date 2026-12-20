@@ -33,7 +33,7 @@ export default function OfferTermsPage() {
 <h2 id="s9" className="font-serif-display font-semibold text-display-md text-brown pt-4 scroll-mt-28">9. Law and courts</h2>
 <p className="font-sans text-body text-ink leading-[1.65]">South African law applies. The courts of Gauteng have jurisdiction, without limiting any non-excludable rights you have under consumer law.</p>
 <h2 id="s10" className="font-serif-display font-semibold text-display-md text-brown pt-4 scroll-mt-28">10. Contact</h2>
-<p className="font-sans text-body text-ink leading-[1.65]">FLATELA (PTY) LTD 2026/291183/07, 75 Kanna Street, Northmead Ext 4, Benoni, 1501, Gauteng. Email and privacy: <a className="text-moss underline" href="mailto:info@khemoconnect.co.za">info@khemoconnect.co.za</a>.</p>
+<p className="font-sans text-body text-ink leading-[1.65]">FLATELA (PTY) LTD 2026/291183/07, 75 Kanna Street, Northmead Ext 4, Benoni, 1501, Gauteng. Email and privacy: <a className="text-moss underline" href="mailto:hello@flatela.cpitu.com">hello@flatela.cpitu.com</a>.</p>
     </LegalChrome>
   );
 }
